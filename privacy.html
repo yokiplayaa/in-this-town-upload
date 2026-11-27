@@ -1,59 +1,151 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Privacy Policy — InThisTownUpload</title>
-  <style>
-    body { font-family: -apple-system, Segoe UI, Roboto, sans-serif; max-width: 720px;
-           margin: 60px auto; padding: 0 20px; line-height: 1.7; color: #222; }
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.1rem; margin-top: 32px; }
-    footer { margin-top: 48px; font-size: .85rem; color: #666; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — InThisTownUpload</title>
+<style>
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;max-width:760px;margin:0 auto;padding:48px 24px 80px;line-height:1.75;color:#1f2328;background:#fff}
+  h1{font-size:28px;margin:0 0 6px}
+  .sub{color:#57606a;margin:0 0 32px}
+  h2{font-size:19px;margin:34px 0 10px;padding-bottom:6px;border-bottom:1px solid #e5e7eb}
+  ul{padding-left:22px}
+  li{margin:5px 0}
+  table{border-collapse:collapse;width:100%;margin:12px 0;font-size:15px}
+  th,td{border:1px solid #d0d7de;padding:8px 10px;text-align:left;vertical-align:top}
+  th{background:#f6f8fa}
+  code{background:#f3f4f6;padding:1px 6px;border-radius:4px;font-size:90%}
+  a{color:#0969da}
+  footer{margin-top:44px;padding-top:16px;border-top:1px solid #e5e7eb;color:#57606a;font-size:14px}
+</style>
 </head>
 <body>
-  <h1>Privacy Policy</h1>
-  <p><em>Last updated: 2026-11-27</em></p>
 
-  <p>InThisTownUpload ("the application") is a personal, private tool operated by a
-     single individual for the sole purpose of uploading that individual's own video
-     files to that individual's own YouTube channel.</p>
+<h1>Privacy Policy</h1>
+<p class="sub">InThisTownUpload — last updated 27 November 2026</p>
 
-  <h2>Data collected</h2>
-  <p>None. The application does not collect, store, share, sell or transfer any
-     personal data of any third party. It contains no analytics, tracking, cookies
-     for advertising, or third-party SDKs.</p>
+<p>
+  This policy explains what InThisTownUpload does with information when it runs. It applies to
+  the desktop application <strong>InThisTownUpload</strong> and to this website.
+  InThisTownUpload is a private, single-user utility; the only person who uses it is its owner.
+</p>
 
-  <h2>Use of Google / YouTube authorisation</h2>
-  <p>The application requests access to the owner's own Google account with the
-     scopes:</p>
-  <ul>
-    <li><code>https://www.googleapis.com/auth/youtube.upload</code> — to upload the
-        owner's own video files;</li>
-    <li><code>https://www.googleapis.com/auth/youtube</code> — to set metadata such as
-        title, description, thumbnails and playlists on the owner's own videos.</li>
-  </ul>
-  <p>Authorisation is granted only by the owner. OAuth tokens are stored locally on
-     the owner's own computer and are never transmitted to any server other than
-     Google's own APIs.</p>
+<h2>1. Who operates this application</h2>
+<p>
+  InThisTownUpload is operated by its owner as a personal tool. It is not a commercial service
+  and is not distributed to the public. Contact:
+  <a href="mailto:irickchen16@gmail.com">irickchen16@gmail.com</a>.
+</p>
 
-  <h2>Data sharing</h2>
-  <p>No data is shared with any third party. Video content is transmitted only to
-     YouTube's official API endpoint as directed by the owner.</p>
+<h2>2. What information is collected</h2>
+<table>
+  <tr><th>Data</th><th>Why it is needed</th><th>Where it is stored</th></tr>
+  <tr>
+    <td>Google OAuth access and refresh token for the owner's own Google Account</td>
+    <td>To call the YouTube Data API on the owner's behalf so a video can be uploaded</td>
+    <td>Local file <code>token.json</code> on the owner's computer only</td>
+  </tr>
+  <tr>
+    <td>The video file the owner chooses to upload (title, description, tags, category, privacy setting, thumbnail)</td>
+    <td>To create the video on the owner's own YouTube channel</td>
+    <td>Sent to Google's YouTube Data API; the original file stays on the owner's computer</td>
+  </tr>
+  <tr>
+    <td>Google Account e-mail address and channel identifier returned by the API</td>
+    <td>To confirm which channel an upload was sent to</td>
+    <td>Local log file on the owner's computer only</td>
+  </tr>
+  <tr>
+    <td>Local upload log (file name, resulting video ID and URL)</td>
+    <td>To avoid uploading the same file twice</td>
+    <td>Local text file on the owner's computer only</td>
+  </tr>
+</table>
 
-  <h2>Retention and deletion</h2>
-  <p>OAuth tokens remain on the owner's computer until the owner deletes them. The
-     owner may revoke access at any time at
-     <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+<p><strong>What is not collected:</strong> no names, addresses, phone numbers, payment details,
+precise location, contacts, browsing history, advertising identifiers or biometric data.
+No data is collected from any person other than the application's owner.</p>
 
-  <h2>Children</h2>
-  <p>The application is not directed to children and has no users other than its
-     owner.</p>
+<h2>3. How information is used</h2>
+<ul>
+  <li>To authenticate the owner to Google and keep that authorisation valid between runs.</li>
+  <li>To upload a video the owner has selected to the owner's own YouTube channel.</li>
+  <li>To set that video's metadata and, optionally, its thumbnail or playlist membership.</li>
+  <li>To report the resulting video URL back to the owner.</li>
+</ul>
+<p>
+  Information is never used for advertising, profiling, marketing, credit assessment, or any
+  automated decision-making about a person.
+</p>
 
-  <h2>Contact</h2>
-  <p>irickchen16@gmail.com</p>
+<h2>4. Google user data and Limited Use</h2>
+<p>
+  InThisTownUpload's use of information received from Google APIs adheres to the
+  <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+  including the Limited Use requirements. Specifically:
+</p>
+<ul>
+  <li>Google user data is used only to provide the upload feature described above.</li>
+  <li>Google user data is not sold, rented or traded to any third party.</li>
+  <li>Google user data is not used for advertising, and is not transferred to advertising platforms, data brokers or information resellers.</li>
+  <li>Google user data is not used to determine creditworthiness or for lending purposes.</li>
+  <li>No human reads Google user data, except where the owner reviews their own upload log, or where required by law.</li>
+</ul>
 
-  <footer><a href="index.html">Back to home</a></footer>
+<h2>5. Sharing and disclosure</h2>
+<p>
+  Data is not shared with any third party. The only external recipient is Google LLC, which
+  receives the video and its metadata because that is the purpose of the tool. Google's handling
+  of that data is governed by the
+  <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.
+  No analytics, crash-reporting, or advertising SDKs are included in the application.
+</p>
+
+<h2>6. Storage, security and retention</h2>
+<ul>
+  <li>All stored data lives on the owner's own computer, inside the owner's Windows user profile.</li>
+  <li>The OAuth token file is readable only by that Windows user account. It is never uploaded anywhere.</li>
+  <li>Data is retained only while the tool is in use. It is deleted when the token file and log file are deleted.</li>
+  <li>Data is not backed up to any cloud service by this application.</li>
+</ul>
+
+<h2>7. Your choices and how to delete data</h2>
+<ul>
+  <li><strong>Revoke access:</strong> visit
+    <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>
+    and remove InThisTownUpload. Access ends immediately.</li>
+  <li><strong>Delete local data:</strong> delete <code>token.json</code> and the upload log file from the computer. No copy remains anywhere else.</li>
+  <li><strong>Delete uploaded videos:</strong> videos can be removed directly from YouTube Studio as normal.</li>
+</ul>
+
+<h2>8. Children</h2>
+<p>
+  This application is not directed at children and is not made available to any other user.
+  It does not knowingly collect information from anyone under 13.
+</p>
+
+<h2>9. International users</h2>
+<p>
+  The application runs on a single computer. When it uploads a video, that video is transferred
+  to Google's servers, which may be located outside the owner's country.
+</p>
+
+<h2>10. Changes to this policy</h2>
+<p>
+  If this policy changes, the revised version will be published on this page with a new
+  "last updated" date. Because the application has a single user, material changes will also be
+  communicated to that owner directly.
+</p>
+
+<h2>11. Contact</h2>
+<p>
+  Questions about this policy or about data handled by InThisTownUpload:
+  <a href="mailto:irickchen16@gmail.com">irickchen16@gmail.com</a>.
+</p>
+
+<footer>
+  <a href="index.html">← Back to InThisTownUpload</a>
+</footer>
+
 </body>
 </html>
